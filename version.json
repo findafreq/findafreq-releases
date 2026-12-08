@@ -1,8 +1,8 @@
 {
-  "version": "0.3.3B",
-  "downloadUrl": "https://github.com/findafreq/findafreq-releases/releases/tag/v0.3.3B",
-  "downloadUrlMac": "https://github.com/findafreq/findafreq-releases/releases/download/v0.3.3B/findafreq-0.3.3B.dmg",
-  "downloadUrlWin": "https://github.com/findafreq/findafreq-releases/releases/download/v0.3.3B/findafreq-0.3.3B.exe",
-  "downloadUrlAndroid": "https://github.com/findafreq/findafreq-releases/releases/download/v0.3.3B/findafreq-0.3.3B.apk",
-  "releaseNotes": "EmailJS in-app reporting, OTA update checks via GitHub, beta update popup, suggested frequency bands with 4 MHz guard band, Android safe-area and scroll fixes, portrait PDF mic plot."
+  "version": "0.3.4B",
+  "downloadUrl": "https://github.com/findafreq/findafreq-releases/releases/tag/v0.3.4B",
+  "downloadUrlMac": "https://github.com/findafreq/findafreq-releases/releases/download/v0.3.4B/findafreq-0.3.4B.dmg",
+  "downloadUrlWin": "https://github.com/findafreq/findafreq-releases/releases/download/v0.3.4B/findafreq-0.3.4B.exe",
+  "downloadUrlAndroid": "https://github.com/findafreq/findafreq-releases/releases/download/v0.3.4B/findafreq-0.3.4B.apk",
+  "releaseNotes": "Automatic in-app updates (you choose), EmailJS in-app reporting, suggested frequency bands with 4 MHz guard band, Android safe-area fixes, portrait PDF mic plot."
 }
