@@ -1,5 +1,8 @@
 {
   "version": "0.3.3B",
-  "downloadUrl": "https://drive.google.com/drive/folders/1mvy7sxB2d3-gHhU5EU1sWPdTZTa4g569?usp=sharing",
-  "releaseNotes": "EmailJS, beta popup, OTA updates, changelog on GitHub"
+  "downloadUrl": "https://github.com/findafreq/findafreq-releases/releases/tag/v0.3.3B",
+  "downloadUrlMac": "https://github.com/findafreq/findafreq-releases/releases/download/v0.3.3B/findafreq-0.3.3B.dmg",
+  "downloadUrlWin": "https://github.com/findafreq/findafreq-releases/releases/download/v0.3.3B/findafreq-0.3.3B.exe",
+  "downloadUrlAndroid": "https://github.com/findafreq/findafreq-releases/releases/download/v0.3.3B/findafreq-0.3.3B.apk",
+  "releaseNotes": "EmailJS in-app reporting, OTA update checks via GitHub, beta update popup, suggested frequency bands with 4 MHz guard band, Android safe-area and scroll fixes, portrait PDF mic plot."
 }
